@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background: #F5F5F7; color: #1D1D1F;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+@layer components {
+  .card { background:#fff; border-radius:18px; border:1px solid rgb(0 0 0 / .06); box-shadow:0 4px 20px rgb(0 0 0 / .04); }
+  .chip { border-radius:999px; border:1px solid rgb(0 0 0 / .1); background:#fff; padding:.4rem .85rem; font-size:.8125rem; cursor:pointer; transition:.2s; }
+  .chip:hover { border-color:#0071E3; color:#0071E3; }
+  .chip-on, .chip-on:hover { background:#0071E3; border-color:#0071E3; color:#fff; }
+}
+:focus-visible { outline:2px solid #0071E3; outline-offset:2px; }
