@@ -25,14 +25,14 @@ Preferensi `U = [energi, fokus, hangat, santai]`, skala 1–10.
 
 ## Dataset
 Nilai atribut adalah penilaian subjektif penyusun, bukan data Spotify. Durasi perkiraan.
-**Verifikasi sebelum dikumpulkan:** artis "Everlasting Love" diasumsikan Robert Knight, dan "Ghost" diasumsikan Justin Bieber.
+
 
 ## Keterbatasan (cantumkan di laporan)
 1. Weighted Scoring menganggap semua atribut "makin tinggi makin baik". Energi rendah hanya mengecilkan bobot energi, tidak menghukum lagu berenergi tinggi. Pada preferensi Mellow tanpa filter kategori, *Weightless* menjadi nomor 1. Filter kategori mengatasinya.
 2. Cosine hanya membandingkan arah vektor, bukan besarnya, dan skornya cenderung tinggi serta rapat.
 3. Parser hanya mengenali kata kunci. Frasa setelah "jangan/tidak" diabaikan.
 
-## 5 Skenario Uji (UAS)
+## 5 Skenario Uji 
 Mulai tiap skenario 1–4 setelah klik Reset, metode Weighted Scoring.
 
 | No | Input | Hasil yang diharapkan (Top 3) |
